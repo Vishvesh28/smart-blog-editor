@@ -19,8 +19,6 @@ The diagram above illustrates the complete data flow from user input through the
 - **Database Layer:** PostgreSQL with JSONB storage for Lexical state
 - **External Services:** Gemini API for AI-powered features
 
-For detailed architecture documentation, see [ARCHITECTURE.md](./ARCHITECTURE.md).
-
 ---
 
 ## 🎯 Features
