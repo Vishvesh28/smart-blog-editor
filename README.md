@@ -2,9 +2,24 @@
 
 A production-ready **Notion-style blog editor** with rich text editing, intelligent auto-save, and AI-powered writing assistance. Built to demonstrate expertise in **System Architecture**, **State Management**, and **Component Design**.
 
-🔗 **Live Demo:** [Deploy URL will be added here]  
-📹 **Demo Video:** [Loom/YouTube link will be added here]  
-📐 **Architecture Diagram:** See [ARCHITECTURE.md](./ARCHITECTURE.md)
+🔗 **Live Demo:** [https://smart-blog-editor-mu.vercel.app]  
+📹 **Demo Video:** [https://www.loom.com/share/0ff80fb2984e4df49e7fc42755dfe300]  
+
+---
+
+## 📐 System Architecture
+
+![System Architecture](./system_architecture_diagram.png)
+
+The diagram above illustrates the complete data flow from user input through the frontend (React + Lexical), API layer (Supabase), database (PostgreSQL), and external AI services (Gemini API).
+
+**Key Components:**
+- **Frontend Layer:** React app with Lexical editor, Zustand state management, and auto-save hook
+- **API Layer:** Supabase REST API and Edge Functions for AI integration
+- **Database Layer:** PostgreSQL with JSONB storage for Lexical state
+- **External Services:** Gemini API for AI-powered features
+
+For detailed architecture documentation, see [ARCHITECTURE.md](./ARCHITECTURE.md).
 
 ---
 
@@ -263,7 +278,7 @@ updatePost: async (id, updates) => {
 
 ```bash
 git clone <YOUR_GIT_URL>
-cd visual-do-it-main
+cd smart-blog-editor
 ```
 
 ### 2. Install Dependencies
@@ -342,7 +357,7 @@ npx netlify deploy --prod --dir=dist
 ## 📁 Project Structure
 
 ```
-visual-do-it-main/
+smart-blog-editor/
 ├── src/
 │   ├── components/
 │   │   └── editor/
@@ -486,13 +501,6 @@ The assignment specifies Python (FastAPI/Flask/Django) for the backend. This imp
 - ✅ All assignment requirements met
 
 If Python backend is strictly required, the same logic can be ported to FastAPI with minimal changes.
-
----
-
-## 👨‍💻 Author
-
-**Internship Assignment Submission**  
-Full Stack Developer Intern Candidate
 
 ---
 
